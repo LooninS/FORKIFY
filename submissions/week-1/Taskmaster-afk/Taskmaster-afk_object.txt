@@ -1,0 +1,31 @@
+========================================
+PART 1: WHO'S BEHIND THE PIXELS
+========================================
+
+What should we call you?
+Kushagra (GitHub: @Taskmaster-afk)
+
+Background or experience with design:
+I am a second-year Information Technology undergraduate at IIIT Allahabad. My background is mostly in software development (C++, Java, Python, and full-stack web dev), and I am actively building my UI/UX and vector design skills through hands-on Figma projects during OpenCode'26.
+
+What kind of design do you enjoy exploring?
+Minimalism, clean UI/UX, geometric iconography, and functional product interfaces where every visual element has a clear purpose.
+
+Designers, brands, or creative styles you love:
+Dieter Rams and Braun's functional industrial design, Teenage Engineering, Nothing, and Linear's clean, high-contrast software interface style.
+
+========================================
+PART 2: PRODUCT DISCOVERY
+========================================
+
+1. The What — Your Object
+A physical tactile Pomodoro focus timer cube — a palm-sized matte desk cube with preset time intervals (15, 25, 45, and 60 minutes) printed on its faces.
+
+2. The Why — Its Purpose
+Phone timers and browser extensions break focus the moment you unlock your screen and see notifications. This physical cube lets you start a timed deep-work or study session simply by flipping the desired duration face-up on your desk, keeping distractions out of reach.
+
+3. The Who — Its Audience
+College students, programmers, writers, and remote workers who spend hours at a desk studying or coding and want a distraction-free, low-friction way to structure focus sessions without relying on their phone.
+
+4. The Wow — Its USP
+Zero buttons or screen clutter during work: built-in motion sensors detect which face is up to start, pause (flip flat), or reset the countdown automatically, using a soft ambient LED ring and gentle haptic pulse instead of a jarring alarm. A lightweight companion app syncs session logs over Bluetooth only after you finish, turning physical flips into clean focus analytics.
