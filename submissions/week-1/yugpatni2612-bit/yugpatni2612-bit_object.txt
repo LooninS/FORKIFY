@@ -1,0 +1,21 @@
+# Objectively Speaking — Product Discovery (@yugpatni2612-bit)
+
+## Who's Behind the Pixels?
+- **Name:** Yug Patni
+- **Background & Design Experience:** I am a first-year B.Tech Information Technology student at IIIT Allahabad. While most of my background is in competitive programming and building Android/web apps, I enjoy designing clean, functional interfaces and exploring how visual hierarchy makes everyday tools easier to use.
+- **Design Interests:** UI/UX, minimalism, typography, and structured product branding.
+- **Inspirations / Styles I Love:** Clean industrial and tech-forward brands like Teenage Engineering, Nothing, and Apple—where hardware simplicity and crisp, high-contrast typography come together.
+
+## Product Discovery
+
+### 1. The What — Your Object
+A **modular magnetic cable organizer pouch (tech roll)** designed to hold chargers, USB-C cables, earbuds, dongles, and power banks in one slim, tangle-free sleeve.
+
+### 2. The Why — Its Purpose
+Students, developers, and commuters carry multiple cables and adapters daily that end up tangled, frayed, or lost at the bottom of a bag. This pouch eliminates clutter, protects connectors from bending, and lets users find and grab the exact cable they need in seconds.
+
+### 3. The Who — Its Audience
+College students, remote workers, software developers, travelers, and creators who move between hostels, classrooms, cafes, and offices with a laptop and multiple gadgets every day.
+
+### 4. The Wow — Its USP
+Unlike generic zippered pouches with loose elastic loops, this organizer uses **snap-in magnetic cable clips and a fold-flat origami layout**—when you unzip it, the entire pouch lays completely flat as a desk tray so you can pull out and coil cables with one hand without spilling anything. It can also include a subtle NFC/QR tag slot for quick contact recovery if left behind.
