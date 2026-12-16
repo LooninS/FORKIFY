@@ -1,0 +1,20 @@
+Hey everyone I am Aarav and my github username is Aarav471471.
+
+I come from a coding background mostly building web and android apps so I am pretty new to formal product design. Even though I dont have a lot of design experience yet I really care about how everyday apps and objects feel to use and I joined Productify to learn how to design something properly from scratch.
+
+I enjoy exploring UI UX and clean minimalism where everything unnecessary is stripped out and the interface or object just feels calm and easy to use. I really like brands and styles like Dieter Rams Apple Teenage Engineering and Linear for how clean and functional they keep things.
+
+
+My Chosen Object
+
+The What:
+A compact windproof travel umbrella that you can carry every day without dealing with wet mess or broken ribs.
+
+The Why:
+Most folding umbrellas feel cheap and annoying. They flip inside out and snap when it gets windy they drip water all over your bag or floor as soon as you fold them and half the time you forget to bring one before it rains anyway. I want to make an umbrella that actually survives wind stays dry when packed away and is easy to remember.
+
+The Who:
+College students daily commuters and travelers who walk or take public transport with a backpack or laptop bag and need something small durable and not messy to carry around.
+
+The Wow:
+My version fixes the three biggest daily annoyances with umbrellas. First it folds inward so the wet side stays inside and slides into a quick dry sleeve that clips onto your bag without leaking. Second it uses flexible vented ribs that bend with strong wind instead of breaking. Third it has a tiny tag in the handle paired with a simple companion app that reminds you to grab it when rain is expected or pings you if you accidentally leave it behind at a cafe or class.
